@@ -1,0 +1,3 @@
+[submodule "lidar_drivers/rplidar_ros"]
+	path = lidar_drivers/rplidar_ros
+	url = https://github.com/Slamtec/rplidar_ros.git
